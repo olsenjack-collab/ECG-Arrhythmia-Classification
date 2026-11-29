@@ -1,7 +1,7 @@
 # ECG Arrhythmia Classification (Binary and 5-Class)
 
 Course project for Foundations of Biomedical AI, University of Florida.
-Author: [Your name]
+Author: Jack Olsen
 
 ## Overview
 This project classifies individual heartbeats from electrocardiogram (ECG) signals
@@ -13,8 +13,8 @@ Models compared: Always-Normal baseline, Logistic Regression, K-Nearest Neighbor
 Random Forest, XGBoost, and a 1D Convolutional Neural Network.
 
 Best models (selected on validation data only):
-- Binary: [model], test accuracy [x.xxx], macro-F1 [x.xxx]
-- 5-class: [model], test accuracy [x.xxx], macro-F1 [x.xxx]
+- Binary: XGBoost, test accuracy 0.981, macro-F1 0.967
+- 5-class: XGBoost, test accuracy 0.981, macro-F1 0.903
 
 ## Dataset
 - Name: ECG Heartbeat Categorization Dataset (Kaggle, `shayanfazeli/heartbeat`)
